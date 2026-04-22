@@ -1,0 +1,235 @@
+body {
+	background-color: bisque;
+	margin: 30px 60px 30px 60px;  
+}
+h1 {
+	color: darkblue;
+	text-align:center;
+	margin: 15px 0px 15px 0px;
+}
+h2 {
+	margin: 15px 0px 15px 0px;
+}
+p {
+	font-family: "Lucida Handwriting", cursive;
+	font-size: 20px;
+	line-height: 1.8;
+}
+
+span.boldtext {
+	font-weight: bold;
+}
+span.italictext{
+	font-style: italic;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px; /* soft rounded corners */
+  margin: 10px 0;
+  display: block; /* removes extra space below images */
+}
+/* a class to push images to the right*/
+.img-right{
+	float: right; 
+	margin-left: 20px;
+	margin-bottom: 10px ;
+}
+/* A class to avoid collision with other parts of the paragraph*/
+.clean{
+	clear:both;
+}
+/* a class to give images a standard*/
+.img-standard {
+  width: 300px;
+  height: auto; /* maintains aspect ratio */
+}
+/* One class for larger images*/
+.img-large {
+  width: 400px;
+  height: auto;
+}
+/* One class for square-ish images */
+.img-medium {
+    width: 350px;
+    height: auto;
+}
+/* A special type for different images*/
+.img-special {
+	width: 350px;
+	height: 300px;
+}
+
+/* Creates a side-by-side container */
+.row {
+    display: flex;
+    gap: 20px;           /* space between images */
+    justify-content: center; /* centers the whole row */
+    margin: 20px 0;
+}
+
+/* Each column takes equal space */
+.column {
+    flex: 1;             /* columns share space equally */
+}
+
+/* Centers a single image by itself */
+.center-image {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+/*Center text class: */
+.text-center {
+    text-align: center;
+}
+/* Make all images responsive on small screens */
+@media (max-width: 600px) {
+    .img-standard, .img-large, .img-medium {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+ul.menu{
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+	background-color: #333;
+	
+}
+li.menu {
+	float: left;
+	border-right: 1px solid #bbb;
+}
+li.menu a{
+	display: block;
+	color: white;
+	text-align: center;
+	padding: 14px 16px;
+	text-decoration: none;
+}
+/* change the link color on hover*/
+li.menu a:hover{
+	background-color: #483D8B;
+}
+/* a class so the user knows in which page he is currently on*/
+.active {
+	background-color: #1a1a6e;
+}
+/* add a right border to all list items, except the last item (last-child) */
+li.menu:last-child {
+	border-right: none;
+}
+table {
+	width: 100%;
+}
+table{
+	border: 1px solid black;
+	border-collapse: collapse;
+	background-color: beige;
+	font-family: "Lucida Handwriting", cursive;
+	padding: 10px;
+}
+th {
+	font-size: 25px;
+	text-align: center;
+	vertical-align: middle;
+	border: 1px solid black;
+	border-collapse: collapse;
+}
+td  {
+	font-size: 20px;
+	text-align: left;
+	vertical-align: middle;
+	border: 1px solid black;
+	border-collapse: collapse;
+}
+/* A class for a row that is not component compatible */
+tr.wrong{
+	background-color: indianred;
+}
+caption {
+	margin: 30px 0px 15px 0px;
+}
+/*Interactive Form CSS*/
+
+form{
+    max-width: 500px;
+    margin: 0 auto 30px;
+    display: grid;
+    gap: 7px;
+    background-color: rgb(28, 139, 156);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgb(0,0,0,1)
+}
+button{
+    background-color: rgb(63, 97, 97);
+    color: rgb(243, 230, 230);
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+button:hover{
+    background-color: rgb(11, 52, 40);
+}
+#cardsContainer {
+  display: grid;
+  /* 'auto-fill' suele ser mejor que 'auto-fit' para evitar que 
+     una sola tarjeta se estire demasiado en pantallas grandes */
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px; /* Espacio real entre tarjetas */
+  padding: 20px;
+  max-width: 1200px; /* Centra el grupo de tarjetas en la pantalla */
+  margin: 0 auto; 
+  font-family: "Lucida Handwriting", cursive;
+}
+
+.card {
+  background: rgb(198, 244, 247);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease; /* Un toque de interactividad */
+  text-align: center;
+  border: 1px solid #f9bebe; /* Define mejor los bordes */
+}
+
+/* Efecto hover opcional para que se vea más profesional */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card img {
+  width: 400px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card h2 {
+  margin: 10px 0 5px;
+}
+
+.card p {
+  margin: 5px 0;
+  color: #444;
+  
+}
+
+.delete-btn {
+  margin-top: 12px;
+  background: crimson;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}
